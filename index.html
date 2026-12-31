@@ -1,9 +1,11 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>K-on Dashboard</title>
-<style>body{background:#0b0e14;color:#e8ecf3;font-family:sans-serif;margin:0;padding:20px}
-.wrap{max-width:1100px;margin:auto}h1{font-size:26px}.sub{color:#9aa7bd}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
+<style>body{background:#0b0e14;color:#e8ecf3;font-family:sans-serif;margin:0}
+.layout{display:flex;min-height:100vh}
+aside{width:280px;flex:none;background:#101623;border-right:1px solid #263145;padding:20px;box-sizing:border-box}
+main{flex:1;padding:20px;min-width:0}h1{font-size:26px;margin:0 0 4px}h2{margin:0 0 8px}
+.sub{color:#9aa7bd}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:20px 0}
 .card{background:#141a26;border:1px solid #263145;border-radius:16px;padding:18px;position:relative}
 .dot{width:14px;height:14px;border-radius:50%;position:absolute;top:20px;right:20px}
 .pill{background:#263145;border-radius:999px;padding:2px 10px;font-size:13px}
@@ -11,27 +13,47 @@
 .bar div{height:100%}table{width:100%;border-collapse:collapse;background:#141a26;border-radius:16px;overflow:hidden}
 td,th{padding:10px 14px;border-bottom:1px solid #263145;text-align:left}
 .note{background:#3a2d10;color:#ffd479;border-radius:12px;padding:12px 16px;margin-top:18px;font-weight:700}
-.stats{display:flex;gap:12px;flex-wrap:wrap}.stat{background:#141a26;border:1px solid #263145;border-radius:12px;padding:10px 16px}</style></head>
-<body><div class="wrap"><h1>🏆 K-on Dashboard</h1>
-<p class="sub">期間: 直近2週間 / 計測開始 2026-12-29 20:29 / 更新 2026-12-31 23:42</p>
-<div class="stats"><div class="stat">首位差 <b>4時間34分</b>（ニブケー–学部）</div>
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.stat{background:#141a26;border:1px solid #263145;border-radius:12px;padding:10px 16px}
+.side h3{font-size:14px;color:#9aa7bd;margin:22px 0 8px}
+.side-row{display:flex;align-items:center;gap:8px;padding:5px 0}.side-row b{margin-left:auto}
+.sdot{width:10px;height:10px;border-radius:50%;flex:none}
+.logo{font-weight:800;font-size:18px}.logo small{display:block;color:#9aa7bd;font-weight:400;font-size:12px;margin-top:2px}
+@media(max-width:760px){.layout{flex-direction:column}aside{width:auto;border-right:0;border-bottom:1px solid #263145}}
+</style></head><body><div class="layout">
+<aside class="side"><div class="logo">Matthew<small>二部吉鯖 K-on Dashboard</small></div>
+<h3>累計（Realms開始から）</h3><div class='side-row'><span class='sdot' style='background:#3498db'></span>ニブケー<b>24時間43分</b></div><div class='side-row'><span class='sdot' style='background:#71368a'></span>学部<b>20時間05分</b></div><div class='side-row'><span class='sdot' style='background:#2ecc71'></span>フォーソン<b>12時間01分</b></div>
+<h3>指標サマリー</h3>
+<div class="side-row">首位差<b>4時間38分</b></div>
+<div class="side-row">同時接続ピーク<b>5人</b></div>
+<div class="side-row">期間の伸び<b>前期間なし（初回期間）</b></div>
+<h3>稼働率</h3><div class='side-row'><span class='sdot' style='background:#3498db'></span>ニブケー<b>50%</b></div><div class='side-row'><span class='sdot' style='background:#71368a'></span>学部<b>100%</b></div><div class='side-row'><span class='sdot' style='background:#2ecc71'></span>フォーソン<b>33%</b></div>
+<h3>1人あたり</h3><div class='side-row'><span class='sdot' style='background:#3498db'></span>ニブケー<b>1時間46分</b></div><div class='side-row'><span class='sdot' style='background:#71368a'></span>学部<b>5時間01分</b></div><div class='side-row'><span class='sdot' style='background:#2ecc71'></span>フォーソン<b>2時間00分</b></div>
+<h3>新規スポットライト（入って1週間）</h3><div class='side-row'>1. 弟子丸<b>17時間28分</b></div><div class='side-row'>2. りゅうき<b>13時間34分</b></div><div class='side-row'>3. 湧大<b>9時間39分</b></div>
+<p class="sub" style="margin-top:22px">2週間おき／月末に更新<br>ページは5分ごとに最新化</p></aside>
+<main><h1>🏆 K-on Dashboard</h1>
+<p class="sub">期間ダッシュボード（直近2週間）/ 計測開始 2026-12-29 20:29 / 更新 2026-12-31 23:46</p>
+<div class="stats"><div class="stat">首位差 <b>4時間38分</b>（ニブケー–学部）</div>
 <div class="stat">同時接続ピーク <b>5人</b></div></div>
 <div class="grid"><section class="card"><div class="dot" style="background:#3498db"></div>
-<h2>ニブケー <span class="pill">43%</span></h2>
-<div class="big">24時間39分</div>
+<h2>ニブケー <span class="pill">44%</span></h2>
+<div class="big">24時間43分</div>
 <p>メンバー 14人 / 稼働 7人（稼働率50%）<br>
-1人あたり 1時間46分<br>TOP: 弟子丸（17時間28分）</p>
-<div class="bar"><div style="width:43%;background:#3498db"></div></div></section><section class="card"><div class="dot" style="background:#71368a"></div>
+1人あたり 1時間46分<br>期間の伸び: 前期間なし（初回期間）<br>
+TOP: 弟子丸（17時間28分）</p>
+<div class="bar"><div style="width:44%;background:#3498db"></div></div></section><section class="card"><div class="dot" style="background:#71368a"></div>
 <h2>学部 <span class="pill">35%</span></h2>
 <div class="big">20時間05分</div>
 <p>メンバー 4人 / 稼働 4人（稼働率100%）<br>
-1人あたり 5時間01分<br>TOP: りゅうき（13時間34分）</p>
+1人あたり 5時間01分<br>期間の伸び: 前期間なし（初回期間）<br>
+TOP: りゅうき（13時間34分）</p>
 <div class="bar"><div style="width:35%;background:#71368a"></div></div></section><section class="card"><div class="dot" style="background:#2ecc71"></div>
 <h2>フォーソン <span class="pill">21%</span></h2>
-<div class="big">11時間57分</div>
+<div class="big">12時間01分</div>
 <p>メンバー 6人 / 稼働 2人（稼働率33%）<br>
-1人あたり 2時間00分<br>TOP: タサカズ（6時間06分）</p>
+1人あたり 2時間00分<br>期間の伸び: 前期間なし（初回期間）<br>
+TOP: タサカズ（6時間10分）</p>
 <div class="bar"><div style="width:21%;background:#2ecc71"></div></div></section></div>
-<h2>個人ランキング TOP10</h2><table><tr><th>#</th><th>名前</th><th>派閥</th><th>プレイ時間</th></tr><tr><td>1</td><td>弟子丸</td><td>ニブケー / 二部帝</td><td>17時間28分</td></tr><tr><td>2</td><td>りゅうき</td><td>学部 / 学部王国</td><td>13時間34分</td></tr><tr><td>3</td><td>湧大</td><td>学部 / 学部王国</td><td>9時間39分</td></tr><tr><td>4</td><td>コウキ</td><td>学部 / 学部王国</td><td>8時間12分</td></tr><tr><td>5</td><td>秀之輔</td><td>ニブケー / 二部帝</td><td>6時間15分</td></tr><tr><td>6</td><td>タサカズ</td><td>フォーソン</td><td>6時間06分</td></tr><tr><td>7</td><td>横尾ゆうたろうさん</td><td>ニブケー / フォーソン / 地底</td><td>5時間51分</td></tr><tr><td>8</td><td>Ikkei</td><td>学部 / 学部王国</td><td>5時間13分</td></tr><tr><td>9</td><td>ゆう</td><td>ニブケー / 二部帝</td><td>2時間45分</td></tr><tr><td>10</td><td>大ちゃん</td><td>ニブケー / 二部帝</td><td>2時間20分</td></tr></table>
+<h2>個人ランキング TOP10</h2><table><tr><th>#</th><th>名前</th><th>派閥</th><th>プレイ時間</th></tr><tr><td>1</td><td>弟子丸</td><td>ニブケー</td><td>17時間28分</td></tr><tr><td>2</td><td>りゅうき</td><td>学部</td><td>13時間34分</td></tr><tr><td>3</td><td>湧大</td><td>学部</td><td>9時間39分</td></tr><tr><td>4</td><td>コウキ</td><td>学部</td><td>8時間12分</td></tr><tr><td>5</td><td>秀之輔</td><td>ニブケー</td><td>6時間19分</td></tr><tr><td>6</td><td>タサカズ</td><td>フォーソン</td><td>6時間10分</td></tr><tr><td>7</td><td>横尾ゆうたろうさん</td><td>ニブケー</td><td>5時間51分</td></tr><tr><td>8</td><td>Ikkei</td><td>学部</td><td>5時間13分</td></tr><tr><td>9</td><td>ゆう</td><td>ニブケー</td><td>2時間49分</td></tr><tr><td>10</td><td>大ちゃん</td><td>ニブケー</td><td>2時間20分</td></tr></table>
 <p class="note">※正しい計測のため、タイムラインへのオプトインを推奨します。入退室は5分おきの記録による概算です。</p>
-</div></body></html>
+</main></div></body></html>
